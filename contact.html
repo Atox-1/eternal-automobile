@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore the possibilities of automotive engineering and bespoke projects with ETERNAL Automobile.">
+
+    <title>ETERNAL Automobile | Contact</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Fonts -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@400;600;700&amp;display=swap">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header and navigation -->
+    <header class="site-header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                ETERNAL<span class="text-accent">.</span>
+                <span class="logo-subtitle">Automobile</span>
+            </a>
+
+            <nav class="navigation" aria-label="Main navigation">
+                <button class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-list"
+                    type="button">
+                    &#9776;
+                </button>
+
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="engineering.html">Engineering</a></li>
+                    <li>
+                        <a href="contact.html" class="active"
+                            aria-current="page">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main>
+
+        <!-- Contact introduction -->
+        <section class="section page-intro">
+            <div class="container">
+
+                <p class="eyebrow">ETERNAL / Contact</p>
+
+                <h1>Let's talk<span class="text-accent">.</span></h1>
+
+                <p class="page-description">
+                    Exceptional automobiles begin with a conversation.
+                    Share your vision and explore the possibilities.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="section contact-section">
+            <div class="container contact-layout">
+
+                <!-- Contact information -->
+                <div class="contact-info">
+
+                    <p class="eyebrow">01 / Get in touch</p>
+
+                    <h2>Your vision.<br>Our expertise.</h2>
+
+                    <p>
+                        Whether you're interested in our collection,
+                        engineering services or a bespoke project,
+                        we welcome your enquiry.
+                    </p>
+
+                    <!-- Collection -->
+                    <div class="contact-category">
+                        <h3>Collection</h3>
+
+                        <p>Discover exceptional automobiles.</p>
+
+                        <a href="collection.html">
+                            Explore collection &rarr;
+                        </a>
+                    </div>
+
+                    <!-- Engineering -->
+                    <div class="contact-category">
+                        <h3>Engineering</h3>
+
+                        <p>Explore new performance possibilities.</p>
+
+                        <a href="engineering.html">
+                            Explore engineering &rarr;
+                        </a>
+                    </div>
+
+                    <!-- Bespoke -->
+                    <div class="contact-category">
+                        <h3>Bespoke</h3>
+
+                        <p>Create something truly individual.</p>
+
+                        <a href="engineering.html#bespoke">
+                            Discover bespoke &rarr;
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Contact form -->
+                <div class="contact-form-container">
+
+                    <p class="eyebrow">02 / Your enquiry</p>
+
+                    <h2>Start a conversation.</h2>
+
+                    <form class="contact-form" id="contact-form">
+
+                        <!-- Full name -->
+                        <div class="form-group">
+                            <label for="name">Full name *</label>
+
+                            <input type="text"
+                                id="name"
+                                placeholder="Your full name"
+                                autocomplete="name"
+                                required>
+                        </div>
+
+                        <!-- Email address -->
+                        <div class="form-group">
+                            <label for="email">Email address *</label>
+
+                            <input type="email"
+                                id="email"
+                                placeholder="Your email address"
+                                autocomplete="email"
+                                required>
+                        </div>
+
+                        <!-- Area of interest -->
+                        <div class="form-group">
+                            <label for="interest">Area of interest *</label>
+
+                            <select id="interest" required>
+                                <option value="" disabled selected>
+                                    Select an option
+                                </option>
+                                <option value="collection">Collection</option>
+                                <option value="engineering">Engineering</option>
+                                <option value="bespoke">Bespoke</option>
+                                <option value="other">Other enquiry</option>
+                            </select>
+                        </div>
+
+                        <!-- Vehicle information -->
+                        <div class="form-group">
+                            <label for="vehicle">Vehicle (optional)</label>
+
+                            <input type="text"
+                                id="vehicle"
+                                placeholder="Make, model and year">
+                        </div>
+
+                        <!-- Message -->
+                        <div class="form-group">
+                            <label for="message">Your message *</label>
+
+                            <textarea id="message"
+                                rows="6"
+                                placeholder="Tell us about your vision..."
+                                required></textarea>
+                        </div>
+
+                        <!-- Form submission -->
+                        <p class="form-note">* Required fields</p>
+
+                        <button type="submit" class="btn">
+                            Submit enquiry &rarr;
+                        </button>
+
+                        <p class="form-note">
+                            This is an educational demonstration form.
+                            No form field values will be transmitted.
+                            Please use fictional information.
+                        </p>
+
+                        <p id="form-status" role="status"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        ETERNAL<span class="text-accent">.</span>
+                    </a>
+
+                    <p>Performance beyond time.</p>
+                </div>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="collection.html">Collection</a>
+                    <a href="engineering.html">Engineering</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ETERNAL Automobile.</p>
+                <p>Educational concept website.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
